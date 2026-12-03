@@ -1,6 +1,6 @@
 ---
 title: Prof Victor Pan published a chapter in The Cambridge Handbook of the Minimalist Program!
-date: 2026-12-3
+date: 2026-12-03
 image:
   focal_point: 'top'
 ---
