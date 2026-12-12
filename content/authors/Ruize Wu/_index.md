@@ -34,7 +34,7 @@ education:
       institution: The University of Hong Kong
       year: 2025
     - course: BA in Japanese
-      institution: Beijing Normal University
+      institution: Beijing Normal University (北京師範大學)
       year: 2023
 
 # Social/Academic Networking
