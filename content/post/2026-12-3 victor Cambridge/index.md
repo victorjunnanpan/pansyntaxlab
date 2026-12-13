@@ -2,7 +2,7 @@
 title: Prof Victor Pan published a chapter in The Cambridge Handbook of the Minimalist Program!
 date: 2026-12-03
 image:
-  focal_point: 'top'
+  focal_point: 'middle'
 ---
 Prof Victor Pan published a chapter ["**Copy and move**"](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-the-minimalist-program/copy-and-move/53EBC1D95E26B783F104502C15DFD9AC) in [**The Cambridge Handbook of the Minimalist Program**](https://www.cambridge.org/gb/universitypress/subjects/languages-linguistics/grammar-and-syntax/cambridge-handbook-minimalist-program?format=HB&isbn=9781108836197#about-the-authors). This is the latest comprehensive handbook on the Minimalist Program, covering the most essential concepts: MERGE, Move, SMT, Workspace, Labeling, Phases, etc. 
 
