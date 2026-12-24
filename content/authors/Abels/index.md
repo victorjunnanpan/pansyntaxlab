@@ -18,7 +18,7 @@ role: Professor of Linguistics, University College London
 
 # Organizations/Affiliations
 organizations:
-  - name: Utrecht University
+  - name: University College London
     url: ''
 
 # Short bio (displayed in user profile at end of posts)
@@ -51,7 +51,7 @@ social:
     link:
   - icon: home
     icon_pack: fas
-    link: https://www.uu.nl/staff/RAGDAlessandro
+    link: https://profiles.ucl.ac.uk/7907-klaus-abels
 # Link to a PDF of your resume/CV from the About widget.
 # To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
 # - icon: cv
