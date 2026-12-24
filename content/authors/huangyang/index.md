@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Prof Yang Huang 黃陽教授
+title: Prof Yang Huang   黃陽教授
 
 # Full name (for SEO)
 first_name: Yang
