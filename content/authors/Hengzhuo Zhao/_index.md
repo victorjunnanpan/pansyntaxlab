@@ -25,18 +25,17 @@ organizations:
 bio: 
 
 interests:
-  - Interrogatives
-  - Non-standard questions
   - Syntax
+  - The Minimalist Program
 
 education:
   courses:
     - course: MA in Linguistics
       institution: The Chinese University of Hong Kong
       year: 2027
-    - course: BSc in Mathematics and Applied Mathematics
-      institution: Soochow University (蘇州大學)
-      year: 2025
+    - course: BA in Translation and Interpreting
+      institution: Fudan University (復旦大學)
+      year: 2026
 
 # Social/Academic Networking
 # For available icons, see: https://docs.hugoblox.com/getting-started/page-builder/#icons
