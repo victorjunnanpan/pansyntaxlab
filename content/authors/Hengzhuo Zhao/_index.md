@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Hengzhuo Zhao 趙恆卓
+title: Humphrey Hengzhuo Zhao 趙恆卓
 
 # Full name (for SEO)
 first_name: Hengzhuo
