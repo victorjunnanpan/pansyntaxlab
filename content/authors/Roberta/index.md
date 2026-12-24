@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: International collaborator
+role: Professor of Syntax and Language Variation, Utrecht University
 
 # Organizations/Affiliations
 organizations:
