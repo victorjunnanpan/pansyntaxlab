@@ -14,11 +14,9 @@ sections:
           - Principal Investigator
           - Collaborators
           - Research Staff
-          - Post Doctoral Researchers
           - PhD Students
           - Research Assistants
           - MA Students
-          - Administration
           - Visitors
           - Alumni
       sort_by: Params.last_name
