@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Syntax, Université Paris Cité & CNRS
+role: Professor of Syntax, Université Paris Cité & CNRS, France
 
 # Organizations/Affiliations
 organizations:
