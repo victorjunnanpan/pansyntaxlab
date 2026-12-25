@@ -1,6 +1,6 @@
 ---
 # Display name
-title: Prof Myung-Kwan Park 박명관 (朴明冠)教授
+title: Prof Myung-Kwan Park 박명관 [朴明冠]教授
 
 # Full name (for SEO)
 first_name: Myung-Kwan 
