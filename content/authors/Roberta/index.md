@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Syntax and Language Variation, Utrecht University
+role: Professor of Syntax and Language Variation, Utrecht University, Netherlands
 
 # Organizations/Affiliations
 organizations:
