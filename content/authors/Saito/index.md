@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor of Linguistics, Nanzan University, Japan
+role: Professor of Linguistics, Nanzan University, Japan (Academic Visitor 2025)
 
 # Organizations/Affiliations
 organizations:
