@@ -14,7 +14,7 @@ authors:
 superuser: false
 
 # Role/position
-role: Professor, Collège de France, France (Academic Visitor 2024)
+role: Professor, Collège de France, France/Università degli Studi di Siena, Italy (Academic Visitor 2024)
 
 # Organizations/Affiliations
 organizations:
